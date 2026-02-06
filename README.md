@@ -8,6 +8,6 @@ The layout is fully responsive and works smoothly across all screen sizes.
 
 ## 🚀 Live Preview
 
-👉 [https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/](https://hossammohammed98.github.io/meals-app/)
+👉 https://hossammohammed98.github.io/meals-app/
 
 
